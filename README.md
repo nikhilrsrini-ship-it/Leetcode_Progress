@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0525-contiguous-array) |
 | [0643-maximum-average-subarray-i](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0682-baseball-game) |
+| [0706-design-hashmap](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0706-design-hashmap) |
 | [0746-min-cost-climbing-stairs](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0875-koko-eating-bananas) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0525-contiguous-array](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0525-contiguous-array) |
 | [0567-permutation-in-string](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0567-permutation-in-string) |
+| [0706-design-hashmap](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0706-design-hashmap) |
 | [0997-find-the-town-judge](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0997-find-the-town-judge) |
 ## Divide and Conquer
 |  |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0303-range-sum-query-immutable) |
+| [0706-design-hashmap](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0706-design-hashmap) |
 | [1603-design-parking-system](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1603-design-parking-system) |
 ## Math
 |  |
@@ -373,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0061-rotate-list](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0061-rotate-list) |
 | [0092-reverse-linked-list-ii](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0092-reverse-linked-list-ii) |
+| [0706-design-hashmap](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0706-design-hashmap) |
 ## Stack
 |  |
 | ------- |
@@ -395,4 +399,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0700-search-in-a-binary-search-tree) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
