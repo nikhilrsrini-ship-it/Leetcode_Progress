@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0226-invert-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0322-coin-change) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -304,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0128-longest-consecutive-sequence) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1971-find-if-path-exists-in-graph) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -388,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0997-find-the-town-judge](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1791-find-center-of-star-graph) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1971-find-if-path-exists-in-graph) |
 ## Queue
 |  |
 | ------- |
