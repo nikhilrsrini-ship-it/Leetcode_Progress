@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0101-symmetric-tree) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0168-excel-sheet-column-title) |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0057-insert-interval) |
 | [0073-set-matrix-zeroes](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0136-single-number) |
@@ -299,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0079-word-search) |
 | [0463-island-perimeter](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0463-island-perimeter) |
 ## Simulation
 |  |
@@ -428,4 +432,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0706-design-hashmap) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
