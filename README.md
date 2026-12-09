@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0016-3sum-closest) |
 | [0061-rotate-list](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0125-valid-palindrome) |
+| [0143-reorder-list](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0344-reverse-string) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0143-reorder-list) |
 | [0509-fibonacci-number](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0509-fibonacci-number) |
 ## Union-Find
 |  |
@@ -403,11 +405,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0061-rotate-list](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0061-rotate-list) |
 | [0092-reverse-linked-list-ii](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0092-reverse-linked-list-ii) |
+| [0143-reorder-list](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0143-reorder-list) |
 | [0706-design-hashmap](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0706-design-hashmap) |
 ## Stack
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0094-binary-tree-inorder-traversal) |
+| [0143-reorder-list](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0144-binary-tree-preorder-traversal) |
 | [0682-baseball-game](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0682-baseball-game) |
 ## Graph Theory
