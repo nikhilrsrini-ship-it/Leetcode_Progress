@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0008-string-to-integer-atoi) |
+| [0013-roman-to-integer](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0079-word-search) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0128-longest-consecutive-sequence) |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0070-climbing-stairs) |
