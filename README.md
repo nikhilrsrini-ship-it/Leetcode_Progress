@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0415-add-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0367-valid-perfect-square) |
+| [0412-fizz-buzz](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0509-fibonacci-number) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0682-baseball-game) |
 | [1603-design-parking-system](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1603-design-parking-system) |
