@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0463-island-perimeter) |
 | [0525-contiguous-array](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0525-contiguous-array) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0455-assign-cookies) |
 ## Sliding Window
 |  |
