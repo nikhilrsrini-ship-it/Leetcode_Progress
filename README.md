@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0463-island-perimeter) |
+| [0495-teemo-attacking](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0495-teemo-attacking) |
 | [0525-contiguous-array](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0525-contiguous-array) |
 | [0643-maximum-average-subarray-i](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0682-baseball-game) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0415-add-strings) |
+| [0495-teemo-attacking](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0495-teemo-attacking) |
 | [0682-baseball-game](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0682-baseball-game) |
 | [1603-design-parking-system](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1603-design-parking-system) |
 | [2073-time-needed-to-buy-tickets](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/2073-time-needed-to-buy-tickets) |
