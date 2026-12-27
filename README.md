@@ -297,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0728-self-dividing-numbers) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/2119-a-number-after-a-double-reversal) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Memoization
 |  |
 | ------- |
@@ -466,4 +467,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0020-valid-parentheses) |
+## Enumeration
+|  |
+| ------- |
+| [3345-smallest-divisible-digit-product-i](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/3345-smallest-divisible-digit-product-i) |
 <!---LeetCode Topics End-->
