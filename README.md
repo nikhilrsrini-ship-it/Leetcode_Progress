@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0463-island-perimeter) |
 | [0495-teemo-attacking](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0495-teemo-attacking) |
 | [0525-contiguous-array](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0525-contiguous-array) |
+| [0560-subarray-sum-equals-k](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0682-baseball-game) |
 | [0706-design-hashmap](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0706-design-hashmap) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0525-contiguous-array](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0525-contiguous-array) |
+| [0560-subarray-sum-equals-k](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0567-permutation-in-string) |
 | [0706-design-hashmap](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0706-design-hashmap) |
 | [0997-find-the-town-judge](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0997-find-the-town-judge) |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0525-contiguous-array) |
+| [0560-subarray-sum-equals-k](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1480-running-sum-of-1d-array) |
 ## Design
 |  |
