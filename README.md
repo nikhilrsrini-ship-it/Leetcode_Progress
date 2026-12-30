@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0463-island-perimeter) |
+| [0994-rotting-oranges](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0875-koko-eating-bananas) |
+| [0994-rotting-oranges](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0997-find-the-town-judge) |
 | [1480-running-sum-of-1d-array](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1480-running-sum-of-1d-array) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -327,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0079-word-search) |
 | [0463-island-perimeter](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0463-island-perimeter) |
+| [0994-rotting-oranges](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0994-rotting-oranges) |
 ## Simulation
 |  |
 | ------- |
