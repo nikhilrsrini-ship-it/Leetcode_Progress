@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0682-baseball-game) |
 | [0706-design-hashmap](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0706-design-hashmap) |
+| [0739-daily-temperatures](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0875-koko-eating-bananas) |
@@ -440,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0144-binary-tree-preorder-traversal) |
 | [0682-baseball-game](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0739-daily-temperatures) |
 ## Graph Theory
 |  |
 | ------- |
@@ -474,4 +476,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/3345-smallest-divisible-digit-product-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/nikhilrsrini-ship-it/Leetcode_Progress/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
